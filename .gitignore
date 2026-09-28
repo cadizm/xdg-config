@@ -1,3 +1,4 @@
+1Password/
 coc/
 configstore/
 exercism/user.json
@@ -6,12 +7,14 @@ gh-copilot/
 gh/hosts.yml
 github-copilot/
 gonzo/
+herdr/.plugins.lock
 herdr/herdr*
 herdr/release-notes.json
 herdr/session.json
 iterm2/
 jgit/
 lvim/
+op/
 opencode/
 redgate/
 simple-update-notifier/

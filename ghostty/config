@@ -13,6 +13,8 @@ cursor-style = block
 cursor-style-blink = false
 shell-integration-features = no-cursor
 
+copy-on-select = clipboard
+
 # Emacs word navigation (readline)
 keybind = super+d=unbind
 keybind = super+b=esc:b
