@@ -4,7 +4,7 @@ onboarding = false
 directory = "~/workspace/src/uc-worktrees"
 
 [keys]
-prefix = "ctrl+v"
+prefix = ["ctrl+v", "ctrl+w"]
 close_workspace = "prefix+alt+d"
 new_worktree = "prefix+shift+c"
 open_worktree = "prefix+shift+o"

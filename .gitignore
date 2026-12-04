@@ -11,6 +11,7 @@ herdr/.plugins.lock
 herdr/herdr*
 herdr/release-notes.json
 herdr/session.json
+herdr/session-snapshots/
 iterm2/
 jgit/
 lvim/
