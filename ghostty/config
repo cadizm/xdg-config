@@ -1,4 +1,10 @@
 # https://ghostty.org/docs/config.
+#
+# List default keybindings with
+#   $ ghostty +list-keybinds --default
+#
+# List current keybindings with
+#   $ ghostty +list-keybinds
 
 background = 15191e
 foreground = feffff
@@ -28,3 +34,7 @@ keybind = super+backspace=esc:backspace
 # Map Ctrl+Enter to send a standard carriage return
 # Fix sending ;5;13~ to the terminal
 keybind = ctrl+enter=text:\r
+
+# Unbind default toggle_fullscreen keybindings
+keybind = super+enter=unbind
+keybind = super+ctrl+f=unbind
